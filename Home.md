@@ -1,1 +1,1 @@
-![](file:///C:/Users/chits/Desktop/schema.PNG)
+![](https://res.cloudinary.com/hitsman/image/upload/v1622073630/schema_b2qhvx.png)
